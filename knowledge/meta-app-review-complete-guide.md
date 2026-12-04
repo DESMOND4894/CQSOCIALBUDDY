@@ -10,11 +10,11 @@
 ## Test User Credentials (for Meta Reviewers)
 
 - **URL:** https://cq-social-buddy.vercel.app/login
-- **Email:** testuser@celticquestfishing.com
-- **Password:** TestUser2026!
+- **Email:** [test account supplied privately]
+- **Password:** [password supplied privately]
 
 **Reviewer instructions (paste into every submission):**
-> To access the app: Go to https://cq-social-buddy.vercel.app/login. Log in with Email: testuser@celticquestfishing.com / Password: TestUser2026!. After logging in, you will see the dashboard with the connected Facebook Page and Instagram account. Navigate to the Inbox to see incoming messages and comments. To test messaging: send a DM to the Celtic Quest Fishing Fleet Facebook Page via Messenger or to @celtic_quest_fleet on Instagram from any account. The message will appear in the app's Inbox, where you can view and send a reply.
+> To access the app: Go to https://cq-social-buddy.vercel.app/login. Log in with Email: [test account supplied privately] / Password: [password supplied privately]. After logging in, you will see the dashboard with the connected Facebook Page and Instagram account. Navigate to the Inbox to see incoming messages and comments. To test messaging: send a DM to the Celtic Quest Fishing Fleet Facebook Page via Messenger or to @celtic_quest_fleet on Instagram from any account. The message will appear in the app's Inbox, where you can view and send a reply.
 
 ---
 
@@ -146,8 +146,8 @@ CQ Social Buddy is a social media management tool for Celtic Quest Fishing Fleet
 
 How to test:
 1. Log into the app at: https://cq-social-buddy.vercel.app/login
-   - Email: testuser@celticquestfishing.com
-   - Password: TestUser2026!
+   - Email: [test account supplied privately]
+   - Password: [password supplied privately]
 2. Navigate to "Engagement" in the left sidebar.
 3. Find a post with comments and click "Reply."
 4. The app posts the reply as a comment on the Page post using the pages_manage_engagement permission.
@@ -159,8 +159,8 @@ CQ Social Buddy is a social media management tool for Celtic Quest Fishing Fleet
 
 How to test:
 1. Log into the app at: https://cq-social-buddy.vercel.app/login
-   - Email: testuser@celticquestfishing.com
-   - Password: TestUser2026!
+   - Email: [test account supplied privately]
+   - Password: [password supplied privately]
 2. After logging in, navigate to the "Engagement" or "Inbox" section in the left sidebar.
 3. You will see user comments and posts from the connected Facebook Page (Celtic Quest Fishing Fleet).
 4. The app reads these comments to display them for review and response by the business owner.

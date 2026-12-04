@@ -9,11 +9,11 @@
 
 ## Test User Credentials (for Meta App Review)
 - **URL:** https://cq-social-buddy.vercel.app/login
-- **Email:** testuser@celticquestfishing.com
-- **Password:** TestUser2026!
+- **Email:** [test account supplied privately]
+- **Password:** [password supplied privately]
 
 **Reviewer instructions (paste into submission):**
-> To access the app: Go to https://cq-social-buddy.vercel.app/login. Log in with Email: testuser@celticquestfishing.com / Password: TestUser2026!. After logging in, you will see the dashboard with the connected Facebook Page and Instagram account. Navigate to the Inbox to see incoming messages and comments. To test messaging: send a DM to the Celtic Quest Fishing Fleet Facebook Page via Messenger or to @celtic_quest_fleet on Instagram from any account. The message will appear in the app's Inbox, where you can view and send a reply.
+> To access the app: Go to https://cq-social-buddy.vercel.app/login. Log in with Email: [test account supplied privately] / Password: [password supplied privately]. After logging in, you will see the dashboard with the connected Facebook Page and Instagram account. Navigate to the Inbox to see incoming messages and comments. To test messaging: send a DM to the Celtic Quest Fishing Fleet Facebook Page via Messenger or to @celtic_quest_fleet on Instagram from any account. The message will appear in the app's Inbox, where you can view and send a reply.
 
 ---
 

@@ -7,13 +7,9 @@
 - **Permissions granted:** pages_show_list, pages_read_engagement, pages_manage_metadata, pages_messaging, instagram_basic, instagram_manage_messages
 - **Pending review:** pages_read_user_content (for reading user comments with commenter names), pages_manage_engagement (for replying to comments)
 
-## Test User Credentials (for Meta App Review)
+## Test User Access (for Meta App Review)
 - **URL:** https://cq-social-buddy.vercel.app/login
-- **Email:** testuser@celticquestfishing.com
-- **Password:** TestUser2026!
-
-**Reviewer instructions (paste into submission):**
-> To access the app: Go to https://cq-social-buddy.vercel.app/login. Log in with Email: testuser@celticquestfishing.com / Password: TestUser2026!. After logging in, you will see the dashboard with the connected Facebook Page and Instagram account. Navigate to the Inbox to see incoming messages and comments. To test messaging: send a DM to the Celtic Quest Fishing Fleet Facebook Page via Messenger or to @celtic_quest_fleet on Instagram from any account. The message will appear in the app's Inbox, where you can view and send a reply.
+- Provide a dedicated, limited-access test account through Meta’s private App Review submission fields. Do not include reviewer credentials in this guide, Git history, or recordings.
 
 ---
 
